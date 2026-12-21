@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:55:21.967Z",
+  "generatedAt": "2026-12-21T11:51:29.953Z",
   "source": {
     "name": "HAL",
     "query": "authIdHal_s:laurent-najman OR authFullName_s:\"Laurent Najman\"",
@@ -577,35 +577,6 @@
       "cleanupNote": ""
     },
     {
-      "id": "hal-05018614",
-      "halId": "hal-05018614",
-      "sourceHalIds": [
-        "hal-05018614"
-      ],
-      "title": "Quantile Activation: Correcting a failure mode of traditional ML models",
-      "authors": [
-        "Aditya Challa",
-        "Sravan Danda",
-        "Laurent Najman",
-        "Snehanshu Saha"
-      ],
-      "year": 2025,
-      "publicationDate": "2025",
-      "status": "published",
-      "type": "ART",
-      "typeLabel": "Journal article",
-      "venue": "Transactions on Machine Learning Research",
-      "publisher": "",
-      "series": "",
-      "pages": "",
-      "isbn": "",
-      "doi": "",
-      "pdfUrl": "https://hal.science/hal-05018614/file/main_tmlr2025.pdf",
-      "halUrl": "https://hal.science/hal-05018614v1",
-      "alternateHalUrls": [],
-      "cleanupNote": ""
-    },
-    {
       "id": "hal-05361809",
       "halId": "hal-05361809",
       "sourceHalIds": [
@@ -632,6 +603,35 @@
       "doi": "10.1109/ITSC60802.2025.11423579",
       "pdfUrl": "https://hal.science/hal-05361809/file/main.pdf",
       "halUrl": "https://hal.science/hal-05361809v1",
+      "alternateHalUrls": [],
+      "cleanupNote": ""
+    },
+    {
+      "id": "hal-05018614",
+      "halId": "hal-05018614",
+      "sourceHalIds": [
+        "hal-05018614"
+      ],
+      "title": "Quantile Activation: Correcting a failure mode of traditional ML models",
+      "authors": [
+        "Aditya Challa",
+        "Sravan Danda",
+        "Laurent Najman",
+        "Snehanshu Saha"
+      ],
+      "year": 2025,
+      "publicationDate": "2025",
+      "status": "published",
+      "type": "ART",
+      "typeLabel": "Journal article",
+      "venue": "Transactions on Machine Learning Research",
+      "publisher": "",
+      "series": "",
+      "pages": "",
+      "isbn": "",
+      "doi": "",
+      "pdfUrl": "https://hal.science/hal-05018614/file/main_tmlr2025.pdf",
+      "halUrl": "https://hal.science/hal-05018614v1",
       "alternateHalUrls": [],
       "cleanupNote": ""
     },
@@ -2777,35 +2777,6 @@
       "cleanupNote": ""
     },
     {
-      "id": "hal-01484896",
-      "halId": "hal-01484896",
-      "sourceHalIds": [
-        "hal-01484896"
-      ],
-      "title": "POWER SPECTRAL CLUSTERING ON HYPERSPECTRAL DATA",
-      "authors": [
-        "Aditya Challa",
-        "Sravan Danda",
-        "B S Daya Sagar",
-        "Laurent Najman"
-      ],
-      "year": 2017,
-      "publicationDate": "2017",
-      "status": "published",
-      "type": "COMM",
-      "typeLabel": "Conference paper",
-      "venue": "International Geoscience and Remote Sensing Symposium",
-      "publisher": "IEEE",
-      "series": "",
-      "pages": "",
-      "isbn": "",
-      "doi": "",
-      "pdfUrl": "https://hal.science/hal-01484896/file/PowerSpectral_IGARSS2017.pdf",
-      "halUrl": "https://hal.science/hal-01484896v1",
-      "alternateHalUrls": [],
-      "cleanupNote": ""
-    },
-    {
       "id": "hal-01597556",
       "halId": "hal-01597556",
       "sourceHalIds": [
@@ -2889,6 +2860,35 @@
       "doi": "10.1007/s11548-017-1612-7",
       "pdfUrl": "https://hal.science/hal-01445849/file/EmptyCatheterSegmentation_2017_HAL_2.0.pdf",
       "halUrl": "https://hal.science/hal-01445849v3",
+      "alternateHalUrls": [],
+      "cleanupNote": ""
+    },
+    {
+      "id": "hal-01484896",
+      "halId": "hal-01484896",
+      "sourceHalIds": [
+        "hal-01484896"
+      ],
+      "title": "POWER SPECTRAL CLUSTERING ON HYPERSPECTRAL DATA",
+      "authors": [
+        "Aditya Challa",
+        "Sravan Danda",
+        "B S Daya Sagar",
+        "Laurent Najman"
+      ],
+      "year": 2017,
+      "publicationDate": "2017",
+      "status": "published",
+      "type": "COMM",
+      "typeLabel": "Conference paper",
+      "venue": "International Geoscience and Remote Sensing Symposium",
+      "publisher": "IEEE",
+      "series": "",
+      "pages": "",
+      "isbn": "",
+      "doi": "",
+      "pdfUrl": "https://hal.science/hal-01484896/file/PowerSpectral_IGARSS2017.pdf",
+      "halUrl": "https://hal.science/hal-01484896v1",
       "alternateHalUrls": [],
       "cleanupNote": ""
     },
@@ -4144,33 +4144,6 @@
       "cleanupNote": ""
     },
     {
-      "id": "hal-00986191",
-      "halId": "hal-00986191",
-      "sourceHalIds": [
-        "hal-00986191"
-      ],
-      "title": "A graph-based mathematical morphology reader",
-      "authors": [
-        "Laurent Najman",
-        "Jean Cousty"
-      ],
-      "year": 2014,
-      "publicationDate": "2014-10-01",
-      "status": "published",
-      "type": "ART",
-      "typeLabel": "Journal article",
-      "venue": "Pattern Recognition Letters",
-      "publisher": "",
-      "series": "",
-      "pages": "3-17",
-      "isbn": "",
-      "doi": "10.1016/j.patrec.2014.05.007",
-      "pdfUrl": "",
-      "halUrl": "https://hal.science/hal-00986191v1",
-      "alternateHalUrls": [],
-      "cleanupNote": ""
-    },
-    {
       "id": "hal-01066586",
       "halId": "hal-01066586",
       "sourceHalIds": [
@@ -4196,6 +4169,33 @@
       "doi": "",
       "pdfUrl": "https://hal.science/hal-01066586/file/couprie_jmlr2014_depth.pdf",
       "halUrl": "https://hal.science/hal-01066586v1",
+      "alternateHalUrls": [],
+      "cleanupNote": ""
+    },
+    {
+      "id": "hal-00986191",
+      "halId": "hal-00986191",
+      "sourceHalIds": [
+        "hal-00986191"
+      ],
+      "title": "A graph-based mathematical morphology reader",
+      "authors": [
+        "Laurent Najman",
+        "Jean Cousty"
+      ],
+      "year": 2014,
+      "publicationDate": "2014-10-01",
+      "status": "published",
+      "type": "ART",
+      "typeLabel": "Journal article",
+      "venue": "Pattern Recognition Letters",
+      "publisher": "",
+      "series": "",
+      "pages": "3-17",
+      "isbn": "",
+      "doi": "10.1016/j.patrec.2014.05.007",
+      "pdfUrl": "",
+      "halUrl": "https://hal.science/hal-00986191v1",
       "alternateHalUrls": [],
       "cleanupNote": ""
     },
@@ -5213,6 +5213,38 @@
       "cleanupNote": ""
     },
     {
+      "id": "hal-00730481",
+      "halId": "hal-00730481",
+      "sourceHalIds": [
+        "hal-00730481"
+      ],
+      "title": "A hybrid algorithm for automatic heart delineation in CT angiography",
+      "authors": [
+        "Imen Melki",
+        "Hugues Talbot",
+        "Jean Cousty",
+        "Laurent Najman",
+        "Céline Pruvot",
+        "Jérôme Knoplioch",
+        "Laurent Launay"
+      ],
+      "year": 2012,
+      "publicationDate": "2012",
+      "status": "published",
+      "type": "COMM",
+      "typeLabel": "Conference paper",
+      "venue": "Computer Assisted Radiology and Surgery - CARS'2012",
+      "publisher": "",
+      "series": "",
+      "pages": "S37-S38",
+      "isbn": "",
+      "doi": "",
+      "pdfUrl": "",
+      "halUrl": "https://hal.science/hal-00730481v1",
+      "alternateHalUrls": [],
+      "cleanupNote": ""
+    },
+    {
       "id": "hal-00787512",
       "halId": "hal-00787512",
       "sourceHalIds": [
@@ -5279,38 +5311,6 @@
       "doi": "",
       "pdfUrl": "",
       "halUrl": "https://hal.science/hal-00622513v1",
-      "alternateHalUrls": [],
-      "cleanupNote": ""
-    },
-    {
-      "id": "hal-00730481",
-      "halId": "hal-00730481",
-      "sourceHalIds": [
-        "hal-00730481"
-      ],
-      "title": "A hybrid algorithm for automatic heart delineation in CT angiography",
-      "authors": [
-        "Imen Melki",
-        "Hugues Talbot",
-        "Jean Cousty",
-        "Laurent Najman",
-        "Céline Pruvot",
-        "Jérôme Knoplioch",
-        "Laurent Launay"
-      ],
-      "year": 2012,
-      "publicationDate": "2012",
-      "status": "published",
-      "type": "COMM",
-      "typeLabel": "Conference paper",
-      "venue": "Computer Assisted Radiology and Surgery - CARS'2012",
-      "publisher": "",
-      "series": "",
-      "pages": "S37-S38",
-      "isbn": "",
-      "doi": "",
-      "pdfUrl": "",
-      "halUrl": "https://hal.science/hal-00730481v1",
       "alternateHalUrls": [],
       "cleanupNote": ""
     },
@@ -5528,45 +5528,6 @@
       "cleanupNote": ""
     },
     {
-      "id": "hal-00622511",
-      "halId": "hal-00622511",
-      "sourceHalIds": [
-        "hal-00622511"
-      ],
-      "title": "Estimation d'une forme mutuelle pour l'évaluation de la segmentation en imagerie cardiaque",
-      "authors": [
-        "Stéphanie Jehan-Besson",
-        "Christophe Tilmant",
-        "Alain de Cesare",
-        "Frédérique Frouin",
-        "Laurent Najman",
-        "Alain Lalande",
-        "Laurent Sarry",
-        "Christopher Casta",
-        "Patrick Clarysse",
-        "Constantin Constantinidés",
-        "Jean Cousty",
-        "Muriel Lefort",
-        "Alexandre Cochet",
-        "Mireille Garreau"
-      ],
-      "year": 2011,
-      "publicationDate": "2011",
-      "status": "published",
-      "type": "COMM",
-      "typeLabel": "Conference paper",
-      "venue": "23ème Colloque GRETSI - Traitement du Signal et des Images (GRETSI '11)",
-      "publisher": "",
-      "series": "",
-      "pages": "10pp.",
-      "isbn": "",
-      "doi": "",
-      "pdfUrl": "",
-      "halUrl": "https://hal.science/hal-00622511v1",
-      "alternateHalUrls": [],
-      "cleanupNote": ""
-    },
-    {
       "id": "hal-00622504",
       "halId": "hal-00622504",
       "sourceHalIds": [
@@ -5734,6 +5695,45 @@
       "doi": "10.1007/978-3-642-19867-0_37",
       "pdfUrl": "",
       "halUrl": "https://hal.science/hal-00730470v1",
+      "alternateHalUrls": [],
+      "cleanupNote": ""
+    },
+    {
+      "id": "hal-00622511",
+      "halId": "hal-00622511",
+      "sourceHalIds": [
+        "hal-00622511"
+      ],
+      "title": "Estimation d'une forme mutuelle pour l'évaluation de la segmentation en imagerie cardiaque",
+      "authors": [
+        "Stéphanie Jehan-Besson",
+        "Christophe Tilmant",
+        "Alain de Cesare",
+        "Frédérique Frouin",
+        "Laurent Najman",
+        "Alain Lalande",
+        "Laurent Sarry",
+        "Christopher Casta",
+        "Patrick Clarysse",
+        "Constantin Constantinidés",
+        "Jean Cousty",
+        "Muriel Lefort",
+        "Alexandre Cochet",
+        "Mireille Garreau"
+      ],
+      "year": 2011,
+      "publicationDate": "2011",
+      "status": "published",
+      "type": "COMM",
+      "typeLabel": "Conference paper",
+      "venue": "23ème Colloque GRETSI - Traitement du Signal et des Images (GRETSI '11)",
+      "publisher": "",
+      "series": "",
+      "pages": "10pp.",
+      "isbn": "",
+      "doi": "",
+      "pdfUrl": "",
+      "halUrl": "https://hal.science/hal-00622511v1",
       "alternateHalUrls": [],
       "cleanupNote": ""
     },
@@ -6296,6 +6296,35 @@
       "cleanupNote": ""
     },
     {
+      "id": "hal-00622409",
+      "halId": "hal-00622409",
+      "sourceHalIds": [
+        "hal-00622409"
+      ],
+      "title": "Power watersheds: a new image segmentation framework extending graph cuts, random walker and optimal spanning forest",
+      "authors": [
+        "Camille Couprie",
+        "Leo Grady",
+        "Laurent Najman",
+        "Hugues Talbot"
+      ],
+      "year": 2009,
+      "publicationDate": "2009",
+      "status": "published",
+      "type": "COMM",
+      "typeLabel": "Conference paper",
+      "venue": "12th International Conference on Computer Vision (ICCV'09)",
+      "publisher": "",
+      "series": "",
+      "pages": "731-738",
+      "isbn": "",
+      "doi": "",
+      "pdfUrl": "",
+      "halUrl": "https://hal.science/hal-00622409v1",
+      "alternateHalUrls": [],
+      "cleanupNote": ""
+    },
+    {
       "id": "hal-00913828",
       "halId": "hal-00913828",
       "sourceHalIds": [
@@ -6385,35 +6414,6 @@
       "doi": "",
       "pdfUrl": "https://hal.science/hal-00622458/file/discreteMorphologicalMerging.pdf",
       "halUrl": "https://hal.science/hal-00622458v1",
-      "alternateHalUrls": [],
-      "cleanupNote": ""
-    },
-    {
-      "id": "hal-00622409",
-      "halId": "hal-00622409",
-      "sourceHalIds": [
-        "hal-00622409"
-      ],
-      "title": "Power watersheds: a new image segmentation framework extending graph cuts, random walker and optimal spanning forest",
-      "authors": [
-        "Camille Couprie",
-        "Leo Grady",
-        "Laurent Najman",
-        "Hugues Talbot"
-      ],
-      "year": 2009,
-      "publicationDate": "2009",
-      "status": "published",
-      "type": "COMM",
-      "typeLabel": "Conference paper",
-      "venue": "12th International Conference on Computer Vision (ICCV'09)",
-      "publisher": "",
-      "series": "",
-      "pages": "731-738",
-      "isbn": "",
-      "doi": "",
-      "pdfUrl": "",
-      "halUrl": "https://hal.science/hal-00622409v1",
       "alternateHalUrls": [],
       "cleanupNote": ""
     },
@@ -6963,63 +6963,6 @@
       "cleanupNote": ""
     },
     {
-      "id": "hal-00622036",
-      "halId": "hal-00622036",
-      "sourceHalIds": [
-        "hal-00622036"
-      ],
-      "title": "Watershed cuts",
-      "authors": [
-        "Jean Cousty",
-        "Gilles Bertrand",
-        "Laurent Najman",
-        "Michel Couprie"
-      ],
-      "year": 2007,
-      "publicationDate": "2007",
-      "status": "published",
-      "type": "COMM",
-      "typeLabel": "Conference paper",
-      "venue": "International Symposium on Mathematical Morphology - International Symposium on Mathematical Morphology'07, 8th International Symposium, Proceedings",
-      "publisher": "INPE",
-      "series": "",
-      "pages": "301-312",
-      "isbn": "",
-      "doi": "",
-      "pdfUrl": "",
-      "halUrl": "https://hal.science/hal-00622036v1",
-      "alternateHalUrls": [],
-      "cleanupNote": ""
-    },
-    {
-      "id": "hal-00622320",
-      "halId": "hal-00622320",
-      "sourceHalIds": [
-        "hal-00622320"
-      ],
-      "title": "Special issue on ISMM05",
-      "authors": [
-        "Christian Ronse",
-        "Laurent Najman",
-        "Etienne Decencière"
-      ],
-      "year": 2007,
-      "publicationDate": "2007",
-      "status": "published",
-      "type": "ISSUE",
-      "typeLabel": "Special issue",
-      "venue": "",
-      "publisher": "",
-      "series": "",
-      "pages": "10pp.",
-      "isbn": "",
-      "doi": "",
-      "pdfUrl": "",
-      "halUrl": "https://hal.science/hal-00622320v1",
-      "alternateHalUrls": [],
-      "cleanupNote": ""
-    },
-    {
       "id": "hal-00622372",
       "halId": "hal-00622372",
       "sourceHalIds": [
@@ -7073,6 +7016,63 @@
       "doi": "",
       "pdfUrl": "",
       "halUrl": "https://hal.science/hal-00622373v1",
+      "alternateHalUrls": [],
+      "cleanupNote": ""
+    },
+    {
+      "id": "hal-00622036",
+      "halId": "hal-00622036",
+      "sourceHalIds": [
+        "hal-00622036"
+      ],
+      "title": "Watershed cuts",
+      "authors": [
+        "Jean Cousty",
+        "Gilles Bertrand",
+        "Laurent Najman",
+        "Michel Couprie"
+      ],
+      "year": 2007,
+      "publicationDate": "2007",
+      "status": "published",
+      "type": "COMM",
+      "typeLabel": "Conference paper",
+      "venue": "International Symposium on Mathematical Morphology - International Symposium on Mathematical Morphology'07, 8th International Symposium, Proceedings",
+      "publisher": "INPE",
+      "series": "",
+      "pages": "301-312",
+      "isbn": "",
+      "doi": "",
+      "pdfUrl": "",
+      "halUrl": "https://hal.science/hal-00622036v1",
+      "alternateHalUrls": [],
+      "cleanupNote": ""
+    },
+    {
+      "id": "hal-00622320",
+      "halId": "hal-00622320",
+      "sourceHalIds": [
+        "hal-00622320"
+      ],
+      "title": "Special issue on ISMM05",
+      "authors": [
+        "Christian Ronse",
+        "Laurent Najman",
+        "Etienne Decencière"
+      ],
+      "year": 2007,
+      "publicationDate": "2007",
+      "status": "published",
+      "type": "ISSUE",
+      "typeLabel": "Special issue",
+      "venue": "",
+      "publisher": "",
+      "series": "",
+      "pages": "10pp.",
+      "isbn": "",
+      "doi": "",
+      "pdfUrl": "",
+      "halUrl": "https://hal.science/hal-00622320v1",
       "alternateHalUrls": [],
       "cleanupNote": ""
     },
@@ -7199,6 +7199,33 @@
       "cleanupNote": ""
     },
     {
+      "id": "hal-00622110",
+      "halId": "hal-00622110",
+      "sourceHalIds": [
+        "hal-00622110"
+      ],
+      "title": "Building the component tree in quasi-linear time",
+      "authors": [
+        "Laurent Najman",
+        "Michel Couprie"
+      ],
+      "year": 2006,
+      "publicationDate": "2006",
+      "status": "published",
+      "type": "ART",
+      "typeLabel": "Journal article",
+      "venue": "IEEE Transactions on Image Processing",
+      "publisher": "",
+      "series": "",
+      "pages": "3531-3539",
+      "isbn": "",
+      "doi": "",
+      "pdfUrl": "https://hal.science/hal-00622110/file/hal.pdf",
+      "halUrl": "https://hal.science/hal-00622110v1",
+      "alternateHalUrls": [],
+      "cleanupNote": ""
+    },
+    {
       "id": "hal-00622035",
       "halId": "hal-00622035",
       "sourceHalIds": [
@@ -7224,33 +7251,6 @@
       "doi": "",
       "pdfUrl": "",
       "halUrl": "https://hal.science/hal-00622035v1",
-      "alternateHalUrls": [],
-      "cleanupNote": ""
-    },
-    {
-      "id": "hal-00622110",
-      "halId": "hal-00622110",
-      "sourceHalIds": [
-        "hal-00622110"
-      ],
-      "title": "Building the component tree in quasi-linear time",
-      "authors": [
-        "Laurent Najman",
-        "Michel Couprie"
-      ],
-      "year": 2006,
-      "publicationDate": "2006",
-      "status": "published",
-      "type": "ART",
-      "typeLabel": "Journal article",
-      "venue": "IEEE Transactions on Image Processing",
-      "publisher": "",
-      "series": "",
-      "pages": "3531-3539",
-      "isbn": "",
-      "doi": "",
-      "pdfUrl": "https://hal.science/hal-00622110/file/hal.pdf",
-      "halUrl": "https://hal.science/hal-00622110v1",
       "alternateHalUrls": [],
       "cleanupNote": ""
     },
@@ -8157,6 +8157,33 @@
       "cleanupNote": ""
     },
     {
+      "id": "hal-00622119",
+      "halId": "hal-00622119",
+      "sourceHalIds": [
+        "hal-00622119"
+      ],
+      "title": "A dynamic hierarchical segmentation algorithm",
+      "authors": [
+        "Laurent Najman",
+        "Michel Schmitt"
+      ],
+      "year": 1994,
+      "publicationDate": "1994",
+      "status": "published",
+      "type": "COMM",
+      "typeLabel": "Conference paper",
+      "venue": "Mathematical Morphology and its applications to Signal Processing II",
+      "publisher": "",
+      "series": "",
+      "pages": "10pp.",
+      "isbn": "",
+      "doi": "",
+      "pdfUrl": "",
+      "halUrl": "https://hal.science/hal-00622119v1",
+      "alternateHalUrls": [],
+      "cleanupNote": ""
+    },
+    {
       "id": "hal-00622117",
       "halId": "hal-00622117",
       "sourceHalIds": [
@@ -8208,33 +8235,6 @@
       "doi": "",
       "pdfUrl": "",
       "halUrl": "https://hal.science/hal-00622061v1",
-      "alternateHalUrls": [],
-      "cleanupNote": ""
-    },
-    {
-      "id": "hal-00622119",
-      "halId": "hal-00622119",
-      "sourceHalIds": [
-        "hal-00622119"
-      ],
-      "title": "A dynamic hierarchical segmentation algorithm",
-      "authors": [
-        "Laurent Najman",
-        "Michel Schmitt"
-      ],
-      "year": 1994,
-      "publicationDate": "1994",
-      "status": "published",
-      "type": "COMM",
-      "typeLabel": "Conference paper",
-      "venue": "Mathematical Morphology and its applications to Signal Processing II",
-      "publisher": "",
-      "series": "",
-      "pages": "10pp.",
-      "isbn": "",
-      "doi": "",
-      "pdfUrl": "",
-      "halUrl": "https://hal.science/hal-00622119v1",
       "alternateHalUrls": [],
       "cleanupNote": ""
     },
