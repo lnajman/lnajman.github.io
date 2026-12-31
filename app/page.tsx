@@ -280,11 +280,14 @@ export default function Home() {
             <li key={item}>{item}</li>
           ))}
         </ul>
-        <p className="section-action">
+        <div className="hero-actions">
+          <Link className="secondary-link" href="/teaching/#khalifa-courses">
+            Khalifa University courses
+          </Link>
           <Link className="text-link" href="/teaching">
             Open the teaching page
           </Link>
-        </p>
+        </div>
       </section>
 
       <footer className="site-footer" id="contact">

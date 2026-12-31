@@ -7,11 +7,39 @@ import { absoluteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Teaching",
   description:
-    "Teaching by Laurent Najman: discrete mathematics, computer science, mathematical morphology, AI, image processing, books, and archived course resources.",
+    "Teaching by Laurent Najman: Khalifa University course websites, teaching references, and archived course resources.",
   alternates: {
     canonical: absoluteUrl("/teaching/"),
   },
 };
+
+const khalifaCourseTerms = [
+  {
+    term: "Fall 2026",
+    courses: [
+      {
+        code: "MATH 346",
+        title: "Mathematical and Statistical Software",
+        href: "https://lnajman.github.io/math346/",
+      },
+    ],
+  },
+  {
+    term: "Spring 2027",
+    courses: [
+      {
+        code: "MATH 435",
+        title: "Mathematical Imaging",
+        href: "https://lnajman.github.io/math435-mathematical-imaging/",
+      },
+      {
+        code: "MATH 318",
+        title: "Statistical Learning",
+        href: "https://lnajman.github.io/math318/",
+      },
+    ],
+  },
+];
 
 const teachingAreas = [
   {
@@ -150,12 +178,13 @@ export default function TeachingPage() {
           <p className="eyebrow">Teaching</p>
           <h1>Courses and supervision</h1>
           <p>
-            I have taught at engineering and Master&apos;s level across discrete
-            mathematics, computer science, mathematical morphology, image
-            processing, signal processing, and artificial intelligence. This
-            page keeps the current teaching profile visible while preserving
-            useful archived resources from the previous website.
+            I teach mathematics at Khalifa University. My teaching also spans
+            computer science, mathematical morphology, image and signal
+            processing, and artificial intelligence.
           </p>
+          <a className="text-link" href="#khalifa-courses">
+            Khalifa University course websites
+          </a>
         </div>
         <aside className="teaching-overview-panel" aria-label="Teaching overview">
           <TeachingVisual />
@@ -171,6 +200,31 @@ export default function TeachingPage() {
             ))}
           </dl>
         </aside>
+      </section>
+
+      <section
+        aria-labelledby="khalifa-courses-title"
+        className="section-shell cv-section"
+        id="khalifa-courses"
+      >
+        <div className="section-heading">
+          <h2 id="khalifa-courses-title">Khalifa University courses</h2>
+        </div>
+        {khalifaCourseTerms.map(({ term, courses }) => (
+          <div className="teaching-term" key={term}>
+            <h3>{term}</h3>
+            <ul className="course-material-list">
+              {courses.map(({ code, title, href }) => (
+                <li key={code}>
+                  <a className="course-material-card" href={href}>
+                    <span>{code}</span>
+                    <strong>{title}</strong>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </section>
 
       <section className="section-shell cv-section">

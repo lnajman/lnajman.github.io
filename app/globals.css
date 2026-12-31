@@ -2411,6 +2411,24 @@ h3 {
   gap: 0.72rem;
 }
 
+.teaching-term {
+  margin-top: 1.5rem;
+}
+
+.teaching-term ul {
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.teaching-term li {
+  display: grid;
+}
+
+.teaching-term .course-material-card {
+  min-height: 0;
+}
+
 .course-material-card {
   display: grid;
   gap: 0.42rem;
